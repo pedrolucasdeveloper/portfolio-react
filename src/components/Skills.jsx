@@ -15,7 +15,6 @@ import {
   FaHtml5, 
   FaCss3Alt, 
   FaGitAlt, 
-  FaNodeJs 
 } from 'react-icons/fa';
 import { SiChakraui, SiVite, SiTypescript } from 'react-icons/si';
 

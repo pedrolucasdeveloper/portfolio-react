@@ -19,7 +19,6 @@ import {
   DrawerCloseButton,
 } from '@chakra-ui/react';
 import { MoonIcon, SunIcon, HamburgerIcon, CloseIcon } from '@chakra-ui/icons';
-import { FaGithub } from 'react-icons/fa';
 
 const NAV_LINKS = [
   { label: 'Início', href: '#top' },
@@ -72,7 +71,6 @@ export default function Navbar() {
             <HStack spacing={3} mr={2}>
               <IconButton
                 aria-label="GitHub"
-                icon={<FaGithub />}
                 as="a"
                 href="https://github.com/pedrolucasdeveloper"
                 target="_blank"
